@@ -1,0 +1,4 @@
+node_modules
+main.js
+manifest.json.old
+.DS_Store
